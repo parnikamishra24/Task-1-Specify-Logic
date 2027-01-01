@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (practice row T08),1,1,PASS,evidence/simulation.log row=8
+T02,Missing or empty input (synthetic S01),REJECTED: enable is missing,REJECTED: enable is missing,PASS,evidence/validation.log
+T03,Constraint violation (synthetic S02),REJECTED: reset=2 is not 0 or 1,REJECTED: reset=2 is not 0 or 1,PASS,evidence/validation.log
